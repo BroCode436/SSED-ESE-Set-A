@@ -81,14 +81,14 @@
             "uid": "ag7m625msgqv4e"
           },
           "editorMode": "code",
-          "expr": "up{job=\"bookstore-backend\"}",
+          "expr": "kube_pod_status_ready{namespace=\"bookstore\", condition=\"true\"}",
           "instant": false,
           "legendFormat": "__auto",
           "range": true,
           "refId": "A"
         }
       ],
-      "title": "Backend Pod Readiness",
+      "title": "Kubernetes Pod Readiness",
       "type": "stat"
     },
     {
@@ -494,6 +494,6 @@
   "timezone": "browser",
   "title": "Bookstore Monitoring",
   "uid": "cg7m6olz4jxfkd",
-  "version": 8,
+  "version": 10,
   "weekStart": ""
 }

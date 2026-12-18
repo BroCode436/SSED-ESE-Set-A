@@ -311,3 +311,15 @@ The exported Grafana dashboard JSON is available at:
 `grafana/bookstore-dashboard.json`
 
 Import this file into Grafana to restore the Bookstore Monitoring dashboard.
+
+## Kubernetes Pod Readiness Monitoring
+
+Prometheus scrapes kube-state-metrics from:
+
+`kube-state-metrics.kube-system.svc.cluster.local:8080`
+
+The Grafana dashboard includes a Kubernetes Pod Readiness panel using:
+
+`kube_pod_status_ready{namespace="bookstore", condition="true"}`
+
+The dashboard JSON export is stored at `grafana/bookstore-dashboard.json`.
