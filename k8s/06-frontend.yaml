@@ -15,8 +15,8 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: bookstore-frontend:v1
-          imagePullPolicy: Never
+          image: brocode436/bookstore-frontend:v1
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
           readinessProbe:

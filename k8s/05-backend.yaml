@@ -15,8 +15,8 @@ spec:
     spec:
       containers:
         - name: backend
-          image: bookstore-backend:v1
-          imagePullPolicy: Never
+          image: brocode436/bookstore-backend:v1
+          imagePullPolicy: Always
           ports:
             - containerPort: 3000
           env:
